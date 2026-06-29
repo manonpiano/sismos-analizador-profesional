@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Analizador Sísmico Profesional 🇲🇽
 
 Aplicación desktop para análisis histórico y predicción de sismos en México basada en datos del 
@@ -34,5 +33,3 @@ Analizador Sísmico Profesional para México - SSN | Predicción y Visualizació
 <img src="screenshots/vector_map.png" width="400" alt="Mapa Vectorial de Densidad">
 
 </div>
-
->>>>>>> e5614a11d78c25344287d8fce658a3d77996e6df
