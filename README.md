@@ -22,4 +22,17 @@ Este proyecto está bajo la **Licencia GNU GPL-3.0** - ver el archivo [LICENSE](
 =======
 # sismos-analizador-profesional
 Analizador Sísmico Profesional para México - SSN | Predicción y Visualización
+
+## 📸 Capturas de Pantalla
+
+<div align="center">
+
+<img src="screenshots/graph.png" width="400" alt="Gráficas de Análisis">
+<img src="screenshots/map_local.png" width="400" alt="Mapa Local">
+
+<img src="screenshots/select_map.png" width="400" alt="Mapa con Selección">
+<img src="screenshots/vector_map.png" width="400" alt="Mapa Vectorial de Densidad">
+
+</div>
+
 >>>>>>> e5614a11d78c25344287d8fce658a3d77996e6df
