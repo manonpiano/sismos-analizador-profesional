@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Analizador Sísmico Profesional 🇲🇽
 
 Aplicación desktop para análisis histórico y predicción de sismos en México basada en datos del 
@@ -18,3 +19,7 @@ Este proyecto está bajo la **Licencia GNU GPL-3.0** - ver el archivo [LICENSE](
 
 ### Autor
 **Arturo Gonzalo Albarran Carriedo** - [@manonpiano](https://github.com/manonpiano)
+=======
+# sismos-analizador-profesional
+Analizador Sísmico Profesional para México - SSN | Predicción y Visualización
+>>>>>>> e5614a11d78c25344287d8fce658a3d77996e6df
